@@ -1,0 +1,2 @@
+// Appointment pages
+export {};

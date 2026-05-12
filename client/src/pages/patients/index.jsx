@@ -1,0 +1,2 @@
+// Patient management pages
+export {};
