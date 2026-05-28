@@ -63,7 +63,7 @@ export default function Home() {
 
         <div className="mt-12 text-gray-400 text-sm">
           <p>Backend: <span className="text-green-400">✅ Running on http://localhost:5000</span></p>
-          <p>Frontend: <span className="text-green-400">✅ Running on http://localhost:5175</span></p>
+          <p>Frontend: <span className="text-green-400">✅ Running on http://localhost:5173</span></p>
           <p>Database: <span className="text-green-400">✅ Connected to MongoDB Atlas</span></p>
         </div>
       </div>

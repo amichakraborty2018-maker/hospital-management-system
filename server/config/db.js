@@ -12,7 +12,6 @@ const connectDB = async () => {
         throw new Error('MONGO_URI environment variable is not set')
       }
 
-      // Connection options with better defaults
       const options = {
         serverSelectionTimeoutMS: 5000,
         socketTimeoutMS: 45000,
@@ -20,11 +19,6 @@ const connectDB = async () => {
         bufferCommands: false,
         autoCreate: true,
         autoIndex: true
-      }
-
-      // Handle SSL/TLS in development - disable for local MongoDB
-      if (process.env.NODE_ENV === 'development') {
-        options.tls = false
       }
 
       console.log('🔄 Connecting to MongoDB...')
